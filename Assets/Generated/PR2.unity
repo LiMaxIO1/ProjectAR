@@ -530,10 +530,10 @@ MonoBehaviour:
   raycasts: {fileID: 0}
   images: {fileID: 0}
   faces: {fileID: 0}
-  cube: {fileID: 8544688143377584526, guid: 077552a641e19394a9713effe6ba33ca, type: 3}
-  sphere: {fileID: 8529346649448072830, guid: 82f78214f72906d4791ee7174af90a5c, type: 3}
+  modelA: {fileID: 8544688143377584526, guid: 077552a641e19394a9713effe6ba33ca, type: 3}
+  modelB: {fileID: 8529346649448072830, guid: 82f78214f72906d4791ee7174af90a5c, type: 3}
   faceObject: {fileID: 4211131894216623726, guid: f51aaf80ff4c88e4eab6dc2d7debf3b6, type: 3}
-  faceVertexIndices: 010000002100000007010000
+  faceVertexIndices: 010000000a000000ea000000c6010000
 --- !u!4 &1712868802
 Transform:
   m_ObjectHideFlags: 0

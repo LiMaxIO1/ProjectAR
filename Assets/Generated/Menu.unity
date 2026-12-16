@@ -133,7 +133,7 @@ GameObject:
   - component: {fileID: 1712868802}
   - component: {fileID: 1712868801}
   m_Layer: 0
-  m_Name: Orange AR menu
+  m_Name: Aqua AR menu
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
