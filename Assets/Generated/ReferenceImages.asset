@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImages
+  m_EditorClassIdentifier: 
+  m_GuidLow: 5759261090246599265
+  m_GuidHigh: 13695689189732306876
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5717258058281186366
+      m_GuidHigh: 12979450060598871681
+    m_SerializedTextureGuid:
+      m_GuidLow: 17488757029500150426
+      m_GuidHigh: 3551022486333727001
+    m_Size: {x: 0.12, y: 0.12}
+    m_SpecifySize: 1
+    m_Name: A
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5191215236679474843
+      m_GuidHigh: 3380577231959400833
+    m_SerializedTextureGuid:
+      m_GuidLow: 8864347125901112853
+      m_GuidHigh: 3952968323712641336
+    m_Size: {x: 0.12, y: 0.12}
+    m_SpecifySize: 1
+    m_Name: B
+    m_Texture: {fileID: 0}
